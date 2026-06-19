@@ -1,0 +1,9 @@
+signal,has_signal,users,upgraded,upgrade_rate
+Viewed feature within 1 day,False,741,198,0.26720647773279355
+Viewed feature within 1 day,True,59,26,0.4406779661016949
+Viewed feature within 3 days,False,653,166,0.2542113323124043
+Viewed feature within 3 days,True,147,58,0.3945578231292517
+5+ events,False,262,0,0.0
+5+ events,True,538,224,0.4163568773234201
+4+ distinct actions,False,361,13,0.036011080332409975
+4+ distinct actions,True,439,211,0.4806378132118451

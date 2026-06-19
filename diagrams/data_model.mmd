@@ -1,0 +1,21 @@
+erDiagram
+    users ||--o{ events : performs
+    users ||--o| payments : upgrades
+    users {
+        int user_id PK
+        date signup_date
+        text country
+        text device
+        text source
+    }
+    events {
+        int user_id FK
+        text event_name
+        timestamp event_time
+    }
+    payments {
+        int user_id FK
+        text plan_type
+        numeric amount
+        date payment_date
+    }

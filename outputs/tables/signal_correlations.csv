@@ -1,0 +1,5 @@
+metric,correlation_with_upgrade
+events_per_user,0.7433840347526741
+distinct_actions,0.608056761280444
+active_days,0.2974352745016373
+days_to_first_feature,-0.13302397310885422

@@ -1,0 +1,5 @@
+step_order,funnel_step,users,conversion_from_previous,overall_conversion_from_signup,dropoff_users,dropoff_rate_from_previous
+1,Signed up,800,1.0,1.0,0.0,0.0
+2,Viewed feature,702,0.8775,0.8775,98.0,0.12250000000000005
+3,Returned within 7 days,398,0.5669515669515669,0.4975,304.0,0.4330484330484331
+4,Upgraded to paid,169,0.42462311557788945,0.21125,229.0,0.5753768844221105
